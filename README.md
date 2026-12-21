@@ -7,6 +7,7 @@
 - 每个技能 = `SKILL.md`（十维风格规范）＋ `references/style_examples.md`（风格样本，137 个技能附带）
 <!-- END:SKILL-STATS -->
 - 一键安装：`npx skills add oscar-wang-xin/xin-skills`
+- 在线试用：[在浏览器中按需选用单部小说十维文风规范试写](https://socialistic.ai/zh/skill/xin-skills-69d00d?utm_source=github&utm_medium=readme&utm_campaign=20261213-chinese-novel-gen-skill-authors&utm_content=hyperlink)（免安装 `npx` 与全量导入 139 个目录，适合先测单本改写效果）
 - 格式遵循 Agent Skills 结构：目录名是**原作中文书名**，`SKILL.md` 的 `name` 是**唯一 ASCII 机器名**（安装器用），`description` / `display_name` 展示中文书名；`npx skills` 实测可完整安装 139 个独立技能。
 
 ---
